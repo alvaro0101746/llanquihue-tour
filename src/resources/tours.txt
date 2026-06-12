@@ -1,0 +1,10 @@
+Ruta Patrimonial Frutillar;Cultural;20000
+Sendero del Volcan Osorno;Aventura;45000
+Tour Fotografico del Lago;Ecoturismo;25000
+Mirador de Llanquihue;Ecoturismo;20000
+Ruta de las Cascadas;Aventura;30000
+Almuerzo en Frutillar;Gastronomico;40000
+Tour Cafeterias del Lago;Gastronomico;25000
+Kayak en el Rio;Aventura;30000
+Degustacion Local;Gastronomico;15000
+Tour en el teatro;Cultural;35000
